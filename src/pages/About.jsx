@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import logo from '../assets/loopangan.jpeg'
+import { Helmet } from 'react-helmet-async'
 
 function About() {
   return (

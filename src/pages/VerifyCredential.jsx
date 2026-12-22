@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { useSearchParams } from "react-router-dom";
 import certificates from "../data/certificates.json";
+import { Helmet } from 'react-helmet-async'
 
 const formatVerifiedAt = (date) => {
   const datePart = date.toLocaleDateString("en-US", {

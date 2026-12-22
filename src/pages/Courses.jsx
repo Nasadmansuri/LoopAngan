@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import CourseCard from '../components/CourseCard'
+import { Helmet } from 'react-helmet-async'
 
 function Courses() {
   const courses = [
